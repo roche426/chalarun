@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chala'Run – Trail à Échalas</title>
+    <!--
+      ===== MODE TEST : référencement désactivé =====
+      Pour la mise en ligne définitive :
+        1. supprimer la balise <meta name="robots"> ci-dessous ;
+        2. décommenter la balise <meta name="description">.
+      Ne pas bloquer le site dans un robots.txt pendant le test : Google ne verrait
+      plus la balise noindex et pourrait quand même référencer l'adresse.
+    -->
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <!--
+    <meta
+      name="description"
+      content="Chala'Run, l'association de trail et course nature d'Échalas : entraînements, sorties et contact."
+    />
+    -->
+    <link rel="icon" href="assets/logo-ecusson-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- ============ EN-TÊTE ============ -->
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="#accueil" class="brand">
+          <img src="assets/logo-ecusson-mark.svg" alt="" width="44" height="47" />
+          <span><strong>Chala'Run</strong><small>Trail &amp; course nature à Échalas</small></span>
+        </a>
+        <button
+          type="button"
+          class="burger"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" class="nav" aria-label="Menu principal">
+          <a href="#club">Le club</a>
+          <a href="#entrainements">Entraînements</a>
+          <a href="#evenements">Événements</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact" class="nav__cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section id="accueil" class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <p class="hero__kicker">Association sportive · Échalas (69700)</p>
+          <h1>Courir entre nos hameaux,<br />partager les sentiers</h1>
+          <p class="hero__lead">
+            Trail, course nature et bonne humeur : une association ouverte à tous les niveaux, du
+            premier footing au trail long, sur les chemins d'Échalas et du Pilat.
+          </p>
+          <div class="hero__actions">
+            <a href="#entrainements" class="btn btn--primary">Voir les entraînements</a>
+            <a href="#contact" class="btn btn--ghost">Nous rejoindre</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CHIFFRES ============ -->
+      <section class="stats">
+        <div class="container stats__grid">
+          <div><strong>3</strong><span>séances par semaine</span></div>
+          <div><strong>4</strong><span>groupes de niveau</span></div>
+          <div><strong>100%</strong><span>nature &amp; convivialité</span></div>
+          <div><strong>4</strong><span>sorties club dans l'année</span></div>
+        </div>
+      </section>
+
+      <!-- ============ LE CLUB ============ -->
+      <section id="club" class="section">
+        <div class="container">
+          <header class="section__head">
+            <p class="eyebrow">Le club</p>
+            <h2>Un village, des hameaux… et des coureurs</h2>
+            <p>
+              Chala'Run réunit les passionné·es de course à pied d'Échalas et des communes voisines.
+              Ici, pas de chrono obligatoire : on court pour le plaisir, on progresse ensemble et on
+              finit souvent autour d'un verre.
+            </p>
+          </header>
+
+          <div class="cards cards--3">
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 20l6-11 4 6 3-4 5 9z" /></svg>
+              </div>
+              <h3>Trail &amp; nature</h3>
+              <p>
+                Des sorties sur les chemins, crêtes et bois autour d'Échalas, avec du dénivelé pour
+                tous les goûts.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="8" cy="8" r="3" />
+                  <circle cx="16" cy="8" r="3" />
+                  <path d="M2 20c0-4 3-6 6-6s6 2 6 6M10 20c0-4 3-6 6-6s6 2 6 6" />
+                </svg>
+              </div>
+              <h3>Tous niveaux</h3>
+              <p>
+                Débutant·es, coureurs confirmés ou adeptes de la marche nordique : chaque séance
+                propose plusieurs allures.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"
+                  />
+                </svg>
+              </div>
+              <h3>Convivialité</h3>
+              <p>
+                Sorties découverte, déplacements en groupe sur les courses de la région, soirée
+                annuelle du club…
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ENTRAÎNEMENTS ============ -->
+      <section id="entrainements" class="section section--tint">
+        <div class="container">
+          <header class="section__head">
+            <p class="eyebrow">Entraînements</p>
+            <h2>Horaires des séances</h2>
+            <p>
+              Toutes les séances partent du <strong>parking de la mairie</strong>, 18 route de la
+              Croix Régis. Pensez à la frontale l'hiver !
+            </p>
+          </header>
+
+          <div class="schedule">
+            <article class="slot">
+              <div class="slot__day"><span>Mardi</span><time>18h30 – 20h00</time></div>
+              <div class="slot__body">
+                <h3>Fractionné &amp; côtes</h3>
+                <p>Échauffement, travail de VMA ou de côtes, retour au calme. Séance encadrée.</p>
+                <ul class="tags">
+                  <li>Tous niveaux</li>
+                  <li>~ 1h30</li>
+                </ul>
+              </div>
+            </article>
+            <article class="slot">
+              <div class="slot__day"><span>Jeudi</span><time>18h30 – 20h00</time></div>
+              <div class="slot__body">
+                <h3>Footing trail</h3>
+                <p>
+                  Sortie nature de 8 à 12 km en groupes d'allure, sur les chemins autour du village.
+                </p>
+                <ul class="tags">
+                  <li>2 groupes d'allure</li>
+                  <li>8–12 km</li>
+                </ul>
+              </div>
+            </article>
+            <article class="slot slot--highlight">
+              <div class="slot__day"><span>Dimanche</span><time>8h30 – 11h30</time></div>
+              <div class="slot__body">
+                <h3>Sortie longue</h3>
+                <p>
+                  Sortie trail avec dénivelé, parfois délocalisée dans le Pilat ou les Monts du
+                  Lyonnais. Lieu précisé chaque semaine sur le groupe du club.
+                </p>
+                <ul class="tags">
+                  <li>15–30 km</li>
+                  <li>D+ variable</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <p class="note">
+            ℹ️ Pendant les vacances scolaires d'été, les séances du mardi sont remplacées par une
+            sortie libre. Les infos de dernière minute sont publiées sur notre page Facebook.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ ÉVÉNEMENTS ============ -->
+      <section id="evenements" class="section">
+        <div class="container">
+          <header class="section__head">
+            <p class="eyebrow">Événements</p>
+            <h2>La vie du club</h2>
+            <p>
+              Au-delà des entraînements, le club se retrouve tout au long de l'année pour des
+              sorties, des courses en groupe et des moments conviviaux.
+            </p>
+          </header>
+
+          <div class="cards cards--2">
+            <article class="card card--flat">
+              <h3>📅 Sorties club</h3>
+              <ul class="list">
+                <li><strong>Janvier</strong> — Galette des rois après la sortie longue</li>
+                <li><strong>Juin</strong> — Sortie découverte dans le Pilat</li>
+                <li><strong>Septembre</strong> — Forum des associations d'Échalas</li>
+                <li><strong>Décembre</strong> — Footing de Noël au profit du Téléthon</li>
+              </ul>
+            </article>
+            <article class="card card--flat">
+              <h3>🏃 Courses en groupe</h3>
+              <p>
+                Chaque saison, le club se donne rendez-vous sur quelques courses de la région :
+                co-voiturage, maillots du club et encouragements garantis.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALERIE ============ -->
+      <section id="galerie" class="section section--dark">
+        <div class="container">
+          <header class="section__head">
+            <p class="eyebrow">Galerie</p>
+            <h2>En images</h2>
+            <p>Entraînements, courses et moments partagés : un aperçu de la vie du club.</p>
+          </header>
+
+          <!-- Pour ajouter une photo : dupliquer un <figure class="slide"> et changer src / alt / légende -->
+          <section
+            class="carousel"
+            aria-roledescription="carrousel"
+            aria-label="Galerie photo du club"
+          >
+            <div class="carousel__track" tabindex="0">
+              <figure class="slide">
+                <img
+                  src="assets/echalas-vue-aerienne.jpg"
+                  alt="Vue aérienne d'Échalas et de ses hameaux"
+                  loading="lazy"
+                />
+                <figcaption>Notre terrain de jeu : Échalas et ses hameaux</figcaption>
+              </figure>
+              <figure class="slide">
+                <img
+                  src="assets/galerie/photo-01.svg"
+                  alt="Sortie longue du dimanche"
+                  loading="lazy"
+                />
+                <figcaption>Sortie longue du dimanche</figcaption>
+              </figure>
+              <figure class="slide">
+                <img
+                  src="assets/galerie/photo-02.svg"
+                  alt="Le club sur une course de la région"
+                  loading="lazy"
+                />
+                <figcaption>Le club sur une course de la région</figcaption>
+              </figure>
+              <figure class="slide">
+                <img
+                  src="assets/galerie/photo-03.svg"
+                  alt="Sortie découverte dans le Pilat"
+                  loading="lazy"
+                />
+                <figcaption>Sortie découverte dans le Pilat</figcaption>
+              </figure>
+              <figure class="slide">
+                <img
+                  src="assets/galerie/photo-04.svg"
+                  alt="Séance de côtes du mardi"
+                  loading="lazy"
+                />
+                <figcaption>Séance de côtes du mardi</figcaption>
+              </figure>
+              <figure class="slide">
+                <img
+                  src="assets/galerie/photo-05.svg"
+                  alt="Footing au coucher du soleil"
+                  loading="lazy"
+                />
+                <figcaption>Footing au coucher du soleil</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/galerie/photo-06.svg" alt="Course enfants" loading="lazy" />
+                <figcaption>Course enfants</figcaption>
+              </figure>
+            </div>
+            <button
+              type="button"
+              class="carousel__btn carousel__btn--prev"
+              aria-label="Photo précédente"
+            >
+              <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+            <button
+              type="button"
+              class="carousel__btn carousel__btn--next"
+              aria-label="Photo suivante"
+            >
+              <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+            <div class="carousel__dots" role="tablist" aria-label="Choisir une photo"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section">
+        <div class="container contact">
+          <div class="contact__info">
+            <p class="eyebrow">Contact</p>
+            <h2>Une question ? Envie d'essayer ?</h2>
+            <p>
+              Écrivez-nous ou venez directement à une séance : on vous attend au parking de la
+              mairie !
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="ico" aria-hidden="true"
+                  ><svg viewBox="0 0 24 24">
+                    <path d="M4 6h16v12H4z" />
+                    <path d="M4 6l8 7 8-7" /></svg
+                ></span>
+                <a href="mailto:contact@chalarun.fr">contact@chalarun.fr</a>
+              </li>
+              <li>
+                <span class="ico" aria-hidden="true"
+                  ><svg viewBox="0 0 24 24">
+                    <path
+                      d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"
+                    /></svg
+                ></span>
+                <a href="tel:+33600000000">06&nbsp;00&nbsp;00&nbsp;00&nbsp;00</a>
+                <small>(Président·e)</small>
+              </li>
+              <li>
+                <span class="ico" aria-hidden="true"
+                  ><svg viewBox="0 0 24 24">
+                    <path d="M12 22s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z" />
+                    <circle cx="12" cy="10" r="2.5" /></svg
+                ></span>
+                <span
+                  >Rendez-vous : parking de la mairie<br />18 route de la Croix Régis, 69700
+                  Échalas</span
+                >
+              </li>
+            </ul>
+
+            <div class="socials">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+              <a href="#">Strava</a>
+            </div>
+          </div>
+
+          <form class="form" action="mailto:contact@chalarun.fr" method="post" enctype="text/plain">
+            <label
+              >Nom et prénom<input type="text" name="nom" required autocomplete="name"
+            /></label>
+            <label>E-mail<input type="email" name="email" required autocomplete="email" /></label>
+            <label
+              >Je souhaite…
+              <select name="objet">
+                <option>Faire une séance d'essai</option>
+                <option>Devenir bénévole ou partenaire</option>
+                <option>Autre demande</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <button type="submit" class="btn btn--primary">Envoyer</button>
+          </form>
+        </div>
+
+        <div class="container map">
+          <iframe
+            title="Carte du point de rendez-vous à Échalas"
+            loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=4.700%2C45.540%2C4.750%2C45.565&amp;layer=mapnik"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="brand brand--light">
+          <img src="assets/logo-ecusson.svg" alt="" width="90" height="111" />
+          <span><strong>Chala'Run</strong><small>Association loi 1901 · Échalas</small></span>
+        </div>
+        <nav class="footer__links" aria-label="Liens du pied de page">
+          <a href="#club">Le club</a>
+          <a href="#entrainements">Entraînements</a>
+          <a href="#evenements">Événements</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact">Contact</a>
+          <a href="https://www.mairie-echalas.fr/" target="_blank" rel="noopener"
+            >Mairie d'Échalas</a
+          >
+        </nav>
+        <p class="footer__copy">
+          © <span id="year">2026</span> Chala'Run · Photo : commune d'Échalas
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

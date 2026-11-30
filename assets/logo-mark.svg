@@ -1,0 +1,35 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="36 36 168 168"
+  role="img"
+  aria-label="Logo Chala'Run"
+>
+  <!-- Version simplifiée du logo, pour les petites tailles (en-tête, favicon) -->
+  <defs>
+    <clipPath id="disc">
+      <circle cx="120" cy="120" r="80" />
+    </clipPath>
+  </defs>
+  <circle cx="120" cy="120" r="84" fill="#003057" />
+  <g clip-path="url(#disc)">
+    <rect x="40" y="40" width="160" height="160" fill="#dcebf2" />
+    <circle cx="168" cy="78" r="12" fill="#ffffff" />
+    <path
+      d="M40 160 Q70 130 92 104 Q112 122 132 124 Q150 120 172 96 Q186 116 200 128 V200 H40 Z"
+      fill="#75b94e"
+    />
+    <path d="M40 188 Q90 168 130 176 Q170 184 200 166 V200 H40 Z" fill="#5a9638" />
+    <g stroke="#003057" stroke-width="4" stroke-linecap="round">
+      <path d="M132 124 V102" />
+      <path d="M125 109 H139" />
+    </g>
+    <g fill="none" stroke="#003057" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M95 137 L87 160" />
+      <path d="M93 141 L104 149 L112 141" />
+      <path d="M93 141 L83 147 L76 156" />
+      <path d="M87 160 L101 165 L104 180" />
+      <path d="M87 160 L80 175 L66 171" />
+    </g>
+    <circle cx="99" cy="126" r="8.5" fill="#003057" />
+  </g>
+</svg>

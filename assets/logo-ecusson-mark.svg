@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 72 272 290" role="img" aria-label="Chala'Run">
+  <!--
+    Version compacte (sans texte) pour l'en-tête et le favicon.
+    Palette : bleu marine #14243b · vert sapin #1f5a3d · orange balisage #f26b1d
+              gris roche #6f7782 / #aab1ba / #c9ced5
+  -->
+  <defs>
+    <clipPath id="ecusson-interieur">
+      <path d="M28 88 H272 V176 C272 259 214 314 150 343 C86 314 28 259 28 176 Z" />
+    </clipPath>
+    <clipPath id="semelle-forme">
+      <path
+        id="semelle"
+        d="M0 -100 C30 -100 42 -78 42 -50 C42 -25 30 0 27 20 C25 40 34 60 32 80 C30 96 16 104 0 104 C-16 104 -32 96 -32 80 C-34 60 -26 40 -26 20 C-28 0 -40 -25 -40 -50 C-40 -78 -28 -100 0 -100 Z"
+      />
+    </clipPath>
+  </defs>
+
+  <!-- Écusson -->
+  <path d="M18 78 H282 V176 C282 266 220 326 150 356 C80 326 18 266 18 176 Z" fill="#14243b" />
+
+  <!-- Scène -->
+  <g clip-path="url(#ecusson-interieur)">
+    <!-- Soleil levant -->
+    <g stroke="#f26b1d" stroke-width="5" stroke-linecap="round">
+      <path d="M200 98 V86" />
+      <path d="M232 109 L240 100" />
+      <path d="M168 109 L160 100" />
+      <path d="M248 136 L260 132" />
+      <path d="M152 136 L140 132" />
+    </g>
+    <circle cx="200" cy="150" r="38" fill="#f26b1d" />
+
+    <!-- Crêts arrondis du Pilat -->
+    <path d="M28 200 Q70 156 108 176 Q150 146 192 168 Q232 142 272 178 V350 H28 Z" fill="#aab1ba" />
+    <!-- Chirats (éboulis de blocs) -->
+    <g fill="#8c949e">
+      <path d="M44 214 l8 -6 l9 3 l-1 8 l-11 2 Z" />
+      <path d="M60 222 l7 -4 l7 3 l-2 7 l-9 1 Z" />
+      <path d="M232 196 l9 -5 l8 4 l-2 8 l-11 1 Z" />
+      <path d="M248 206 l7 -3 l6 4 l-3 6 l-8 0 Z" />
+      <path d="M218 210 l6 -3 l6 3 l-2 6 l-8 0 Z" />
+    </g>
+
+    <!-- Semelle de trail qui grimpe vers le soleil -->
+    <g transform="translate(140 232) rotate(50) scale(0.82)">
+      <use href="#semelle" fill="#6f7782" stroke="#14243b" stroke-width="5" />
+      <g clip-path="url(#semelle-forme)">
+        <!-- Crampons avant en chevrons -->
+        <g fill="#c9ced5">
+          <path d="M-18 -78 L0 -86 L18 -78 L18 -71 L0 -79 L-18 -71 Z" />
+          <path d="M-28 -60 L0 -70 L28 -60 L28 -52 L0 -62 L-28 -52 Z" />
+          <path d="M-32 -42 L0 -52 L32 -42 L32 -34 L0 -44 L-32 -34 Z" />
+          <path d="M-30 -24 L0 -34 L30 -24 L30 -16 L0 -26 L-30 -16 Z" />
+        </g>
+        <!-- Bande orange façon balisage -->
+        <rect x="-50" y="-4" width="100" height="12" fill="#f26b1d" />
+        <!-- Crampons talon en blocs (chirats) -->
+        <g fill="#c9ced5">
+          <rect x="-24" y="34" width="19" height="12" rx="3" />
+          <rect x="4" y="34" width="19" height="12" rx="3" />
+          <rect x="-26" y="54" width="20" height="12" rx="3" />
+          <rect x="5" y="54" width="21" height="12" rx="3" />
+          <rect x="-20" y="74" width="16" height="12" rx="3" />
+          <rect x="4" y="74" width="16" height="12" rx="3" />
+        </g>
+      </g>
+      <!-- Lignes de vitesse -->
+      <g stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+        <path d="M-56 -6 V24" />
+        <path d="M-60 34 V70" />
+        <path d="M-52 80 V100" />
+      </g>
+    </g>
+
+    <!-- Forêt de sapins -->
+    <path d="M28 296 Q90 278 150 290 Q210 278 272 294 V350 H28 Z" fill="#1f5a3d" />
+    <g fill="#1f5a3d">
+      <path d="M44 252 L55 272 L50 272 L61 296 L27 296 L38 272 L33 272 Z" />
+      <path d="M68 238 L82 263 L76 263 L90 296 L46 296 L60 263 L54 263 Z" />
+      <path d="M94 256 L104 274 L100 274 L110 296 L78 296 L88 274 L84 274 Z" />
+      <path d="M208 254 L219 274 L214 274 L225 296 L191 296 L202 274 L197 274 Z" />
+      <path d="M232 236 L246 262 L240 262 L254 296 L210 296 L224 262 L218 262 Z" />
+      <path d="M258 252 L268 271 L264 271 L274 296 L242 296 L252 271 L248 271 Z" />
+    </g>
+  </g>
+
+  <!-- Liseré -->
+  <path
+    d="M28 88 H272 V176 C272 259 214 314 150 343 C86 314 28 259 28 176 Z"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="3"
+  />
+</svg>
