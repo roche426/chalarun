@@ -4,7 +4,7 @@
   role="img"
   aria-label="Logo Chala'Run"
 >
-  <!-- Version simplifiée du logo, pour les petites tailles (en-tête, favicon) -->
+  <!-- Simplified logo for small sizes (header, favicon) -->
   <defs>
     <clipPath id="disc">
       <circle cx="120" cy="120" r="80" />
